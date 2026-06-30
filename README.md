@@ -1,27 +1,27 @@
-# 📩 SMS Spam Detection using NLP
+#  SMS Spam Detection using NLP
 
 An end-to-end Natural Language Processing (NLP) pipeline built to automatically classify text messages as Spam or Clean (Ham). This project focuses on text preprocessing, feature extraction using TF-IDF, and evaluating the critical tradeoff between Precision and Recall in real-world filtering systems.
 
-## 🚀 Project Overview
+##  Project Overview
 
 In content moderation and spam filtering, relying solely on model "accuracy" can be misleading. This project trains and compares two machine learning models—**Naive Bayes** and **Logistic Regression**—to understand how they handle false positives and missed spam. 
 
 The repository includes a custom manual error analysis workflow and a real-time testing function that visualizes how the AI processes unseen text in the wild.
 
-## 🛠️ Tech Stack & Libraries
+##  Tech Stack & Libraries
 * **Python** * **Pandas & NumPy:** Data manipulation and analysis
 * **Scikit-Learn:** Model building (Multinomial Naive Bayes, Logistic Regression), TF-IDF Vectorization, and performance metrics
 * **NLTK:** Natural language text processing (Stopwords removal)
 * **Matplotlib:** Data visualization
 
-## 🧠 Pipeline Architecture
+##  Pipeline Architecture
 1. **Data Preprocessing:** Lowercasing, punctuation removal, and NLTK stopword filtering.
 2. **Vectorization:** Converting clean text into numerical features using `TfidfVectorizer`.
 3. **Model Training:** Training baseline models to classify text.
 4. **Evaluation:** Analyzing Accuracy, Precision, and Recall.
 5. **Real-World Inference:** Passing new, unseen text through the pipeline for instant classification.
 
-## 📊 Evaluation & Results
+##  Evaluation & Results
 
 While Naive Bayes achieved a perfect Precision score (0 false alarms), Logistic Regression provided a different balance of metrics. 
 
